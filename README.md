@@ -16,6 +16,8 @@ Bienvenido a mi portafolio técnico. En este repositorio compilo y documento los
 - **Proyecto Inicial Laravel:** [anthonymartinez-cpu/Actividad_Proyecto_Lenguaje](https://github.com/anthonymartinez-cpu/Actividad_Proyecto_Lenguaje) — `Completado`
 - **Proyecto PHP / Laravel (Final 1er Parcial):** [anthonymartinez-cpu/Proyecto_PHP](https://github.com/anthonymartinez-cpu/Proyecto_PHP) — `Completado`
 - **Proyecto Grupal (Mundial 2026 - con Juan Fernando Pastor):** [juanferp912/proyectoLenguajes1parcial](https://github.com/juanferp912/proyectoLenguajes1parcial) — `Completado`
+- **Actividad HTML JS y CSS: ** [anthonymartinez-cpu/Restaurante_DAW](https://github.com/anthonymartinez-cpu/Restaurante_DAW) - `Completado`
+- **Taller Fronted con Angular: ** [anthonymartinez-cpu/Taller-fronte](https://github.com/anthonymartinez-cpu/Taller-fronted) - `Completado`
 
 ### Programación Lógica (Prolog)
 - **Actividad 3:** [anthonymartinez-cpu/Lenguaje_Actividad3](https://github.com/anthonymartinez-cpu/Lenguaje_Actividad3)
@@ -34,7 +36,7 @@ Bienvenido a mi portafolio técnico. En este repositorio compilo y documento los
 - **NestJS API:** [anthonymartinez-cpu/Taller-Nest](https://github.com/anthonymartinez-cpu/Taller-Nest)
 - **Docker:** [anthonymartinez-cpu/Docker](https://github.com/anthonymartinez-cpu/Docker)
 - **React:** [anthonymartinez-cpu/React_Taller](https://github.com/anthonymartinez-cpu/React_Taller)
-
+- **NestJS API Taller Album: ** [anthonymartinez-cpu/Taller-Nest](https://github.com/anthonymartinez-cpu/Taller-Nest)
 ---
 
 ## Estadísticas de GitHub
